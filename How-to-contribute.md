@@ -1,5 +1,3 @@
-# How do I contribute?
-
 ## Step 1: Sign up for a Github account
 
 If you haven't already, signup for an account on Github (The site you're currently on)
