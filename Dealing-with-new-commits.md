@@ -2,8 +2,8 @@ I will make new commits from time to time, and if you've already forked it, you 
 
 ## Step 1: Download git bash
 
-If you don't already have git bash, download it from (here)[https://git-scm.com/downloads] before continuing.
+If you don't already have git bash, download it from [here](https://git-scm.com/downloads]) before continuing.
 
 ## Step 2: Follow github's step-by-step tutorial
 
-Click (here)[https://help.github.com/articles/syncing-a-fork/] to be directed to it.
+Click [here](https://help.github.com/articles/syncing-a-fork/) to be directed to it.
