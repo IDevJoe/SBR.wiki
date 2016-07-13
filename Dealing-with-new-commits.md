@@ -15,3 +15,7 @@ Click [here](https://help.github.com/articles/syncing-a-fork/) to be directed to
 ### Getting `CONFLICT (CONTENT)`?
 
 Click [here](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/)
+
+### `Your local changes to the following files would be overwritten by merge`
+
+Follow the answer [here](http://stackoverflow.com/questions/15745045/how-do-i-resolve-git-saying-commit-your-changes-or-stash-them-before-you-can-me)
