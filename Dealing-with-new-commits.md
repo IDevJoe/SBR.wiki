@@ -11,3 +11,7 @@ https://help.github.com/articles/configuring-a-remote-for-a-fork/
 ## Step 2: Follow github's step-by-step tutorial
 
 Click [here](https://help.github.com/articles/syncing-a-fork/) to be directed to it.
+
+### Getting `CONFLICT (CONTENT)`?
+
+Click [here](https://help.github.com/articles/resolving-a-merge-conflict-from-the-command-line/)
