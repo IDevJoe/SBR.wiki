@@ -1,1 +1,1 @@
-If you're having issues contributing, or have questions, please [join my discord](http://discord.me/idevjoeserver) and use password idevjoe123.
+If you're having issues contributing, or have questions, please [join the SBR discord](https://discord.me/sbr)
